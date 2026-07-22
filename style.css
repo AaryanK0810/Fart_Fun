@@ -1,0 +1,20 @@
+.buttonContainer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+button {
+    padding: 10px 20px;
+    font-size: 16px;
+    border: none;
+    border-radius: 5px;
+    background-color:#CC8B96;
+    color: white;
+    transition: background-color 0.3s ease;
+}
+
+button:hover{
+    cursor: url(peach-emoji.png) 0 0, auto;
+}
